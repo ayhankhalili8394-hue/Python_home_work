@@ -1,0 +1,13 @@
+# This file records the segment order used by Manim.
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/7f975e3d010681df4d697e082659a314c8a939f2a16834830899e7390e0bbdd3.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/4537527107f7fc0b136669cef6f6e79e389dad40184b27911fb248ce218301f6.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/ba43107b224bfa456f8a3fb5374393e510941cbfb6be0fbd4cc08789481e4075.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/7cdf4e8129e07a5281e356ac79506a26296833c941ba45f306fc8acbe8086255.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/b9efd40f8c93b83d8101c9d29f2f110ee3859ec4c5a7a9dcedcce5ce01500c88.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/6e060d981a27fc00b3b9cd7012da059d85ebf9405247e541ef51471e32a9672b.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/70f2e7cb1fe781f310213458190f5fd67a89e58e5be7315ea69bb2646e4d08b4.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/9f8a22bf91163b68e3e772a7704c1c9cb553631211cc5422f222491d418e876a.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/a857e13ee56fd2037341295b6e6182ac4cd2338fdda3b61f1bc13c2fd935d6ab.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/463de5c7a4cb8e3534c4dc2b0bd87949a99efa770af790ca4a4662356c5309b3.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/8b893d3382da8dad2f50057499d384070357d21c689ac6ecd5b55ba4573a3370.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/GeometricStory/f33bf8ff1f203d1df4fef73321f716eb4827019483b235420a2f28eb788eab10.mp4'

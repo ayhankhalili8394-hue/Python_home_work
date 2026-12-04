@@ -1,0 +1,10 @@
+# This file records the segment order used by Manim.
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/723e5957b1cc7aab1e9f11bceffa3e6910e337ba07e599ba78936245376ade56.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/47d9ee5121d700a0c55ce18597a9256d5b6bdb80b2e74f8f93aa5a5417da9265.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/f89fc58aad43b08a33ddd628a425c469e26e23404d0cf32fbcce36a61a9cd7d1.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/670156f7050729830c7e769f1c61a1508eb776124125372fa8126cda57084244.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/9558b09899e0275a07f71b2a6785668e909be2672ad13e9fdc835c4890379dcd.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/b96721fa9bd35ebad53de895d2f266650df06d23d9e0372c54d48d98925769d2.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/841b054bc2c86879f99e462b51035fd177614cac47e92e5872108c757faddae3.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/0e4199b7638913487ad420d225e592bd4f9e24ea7a2d7a17103394f4429eca04.mp4'
+file 'file:C:/Users/Ayhan/OneDrive/Desktop/My home works/media/videos/lonely_shape/480p15/partial_movie_files/LonelyTriangle/d8f0d37afbf8219c0f8f12462ee8f61032a5e7056864c49348c593b0e7b4d62d.mp4'
